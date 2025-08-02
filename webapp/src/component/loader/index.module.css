@@ -1,0 +1,50 @@
+.loader {
+    --border-width: 3px;
+    --color: red;
+    --size: 40px;
+
+    flex-grow: 1;
+
+    &.type-page {
+        position: relative;
+        display: block;
+        min-height: inherit;
+        height: 100%;
+        width: 100%;
+    }
+
+    &.type-section {
+        position: relative;
+        display: block;
+        height: 40px;
+        width: 100%;
+    }
+
+    &::before,
+    &::after {
+        content: '';
+        border-radius: 50%;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        text-indent: -9999em;
+        width: var(--size);
+        height: var(--size);
+        box-shadow: 0 0 5px 2px rgb(0 0 0 / 30%) inset;
+    }
+
+    &::after {
+        box-shadow: 0 var(--border-width) 0 var(--color) inset;
+        animation: spin 2s linear infinite;
+    }
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

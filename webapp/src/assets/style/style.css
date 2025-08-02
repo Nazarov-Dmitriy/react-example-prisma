@@ -1,0 +1,23 @@
+/* stylelint-disable-next-line import-notation */
+@import 'tailwindcss';
+
+@theme static {
+    --breakpoint-xs: 320px;
+    --breakpoint-sm: 640px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl: 1440px;
+    --color-ccc: #631919;
+}
+
+@layer components {
+    /* .header-container {
+        padding: 0 16px;
+        width: calc(100% + 32px);
+        margin-left: -16px;
+        color: #333;
+
+        @media (width >=theme(--breakpoint-md)) {
+              }
+    } */
+}
